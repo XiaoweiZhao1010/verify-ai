@@ -1,0 +1,5 @@
+{
+  "name": "Verify AI",
+  "description": "An intelligent fact-checking assistant that uses Google Search Grounding to verify claims, debunk myths, and provide sourced evidence for any text input.",
+  "requestFramePermissions": []
+}
